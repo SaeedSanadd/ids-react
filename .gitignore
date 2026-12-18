@@ -2,6 +2,3 @@ node_modules
 dist
 *.local
 .vite
-
-# Dataset (add your own copy to public/)
-public/train.csv
