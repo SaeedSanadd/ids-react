@@ -17,8 +17,8 @@ A dashboard for exploring the NSL-KDD intrusion detection dataset, built with Re
    ```
    npm install
    ```
-2. Put the dataset file `train.csv` in the `public/` folder.
-   It needs these columns: `protocol_type`, `service`, `flag`, `src_bytes`, `dst_bytes`, `duration`, `class`.
+2. The dataset is already included at `public/train.csv` (NSL-KDD, about 151,000 records).
+   To use another file, it needs these columns: `protocol_type`, `service`, `flag`, `src_bytes`, `dst_bytes`, `duration`, `class`.
 3. Start the app:
    ```
    npm run dev
